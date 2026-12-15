@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:152550,100:FF451A&height=200&section=header&text=Cheikh%20Ahmed%20Tidiane%20Thiandoum&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%20turn%20ideas%20into%20products&descAlignY=58&descSize=18" width="100%"/>
+<img src="./profile/banner.gif" alt="Goku warming up vs Broly" width="100%"/>
+
+<h3>Yo, I'm Cheikh Ahmed Tidiane (imRYiUK)</h3>
+
+Just building cool stuff on the web, tweaking my Omarchy / Hyprland setup, and messing around with AI coding agents.
 
 <a href="mailto:imahmedtidiane@gmail.com"><img src="https://img.shields.io/badge/Email-imahmedtidiane%40gmail.com-FF451A?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
@@ -8,28 +12,14 @@
 
 <br/>
 
-### `01` About
+### Currently
 
-I build digital products where **design clarity** meets **engineering rigor**. My approach starts with the real problem, not the technology — I help teams design and build fast, useful, memorable software.
-
-<table>
-<tr>
-<td align="center"><b>4+</b><br/><sub>years building</sub></td>
-<td align="center"><b>20+</b><br/><sub>projects delivered</sub></td>
-<td align="center"><b>100%</b><br/><sub>product focused</sub></td>
-</tr>
-</table>
+- Building full-stack web apps (backend, frontend & infra)
+- Playing around with AI-assisted coding workflows and Omarchy / Hyprland rice & tooling
 
 <br/>
 
-### `02` Currently
-
-- 🔭 Building full-stack web platforms — backend, frontend & infra
-- 🌱 Exploring AI-assisted engineering workflows (Claude Code) and Omarchy/Hyprland tooling
-
-<br/>
-
-### `03` Toolkit
+### Toolkit
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,c,js,ts,python,php,html,css,postgres,bash,angular,nestjs,spring,nextjs,react,flutter,tailwind,git,docker,linux,githubactions,vscode,postman" alt="Toolkit"/>
@@ -37,9 +27,7 @@ I build digital products where **design clarity** meets **engineering rigor**. M
 
 <br/>
 
-### `04` GitHub Stats
-
-> Generated on a schedule by a GitHub Actions workflow in this repo — static SVGs, no third-party server dependency at request time.
+### GitHub Stats
 
 <p align="left">
   <img src="./profile/stats.svg" alt="GitHub Stats" height="165"/>
@@ -52,16 +40,8 @@ I build digital products where **design clarity** meets **engineering rigor**. M
 
 <br/>
 
-### `05` Contribution Snake
+### Contribution Snake
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/imRYiUK/imRYiUK/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%"/>
 </p>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF451A,100:152550&height=100&section=footer" width="100%"/>
-
-</div>
