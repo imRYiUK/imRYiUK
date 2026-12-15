@@ -2,7 +2,7 @@
 
 <img src="./profile/banner.gif" alt="Goku warming up vs Broly" width="100%"/>
 
-<h3>Yo, I'm Cheikh Ahmed Tidiane (imRYiUK)</h3>
+<h3>Yo, I'm Cheikh Ahmed Tidiane Thiandoum (imRYiUK)</h3>
 
 <p>
 I build stuff.<br/>
