@@ -4,26 +4,11 @@
 
 <h3>Yo, I'm Cheikh Ahmed Tidiane (imRYiUK)</h3>
 
-Just building cool stuff on the web, tweaking my Omarchy / Hyprland setup, and messing around with AI coding agents.
+I build stuff — mostly orchestrating agentic workflows to ship ideas fast.
 
 <a href="mailto:imahmedtidiane@gmail.com"><img src="https://img.shields.io/badge/Email-imahmedtidiane%40gmail.com-FF451A?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
-
-<br/>
-
-### Currently
-
-- Building full-stack web apps (backend, frontend & infra)
-- Playing around with AI-assisted coding workflows and Omarchy / Hyprland rice & tooling
-
-<br/>
-
-### Toolkit
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,c,js,ts,python,php,html,css,postgres,bash,angular,nestjs,spring,nextjs,react,flutter,tailwind,git,docker,linux,githubactions,vscode,postman" alt="Toolkit"/>
-</p>
 
 <br/>
 
