@@ -6,7 +6,6 @@
 
 <p>
 I build stuff.<br/>
-I orchestrate AI agents to ship products, automate workflows, and turn ideas into working software.
 </p>
 
 <a href="mailto:imahmedtidiane@gmail.com"><img src="https://img.shields.io/badge/Email-imahmedtidiane%40gmail.com-FF451A?style=for-the-badge&logo=gmail&logoColor=white" /></a>
