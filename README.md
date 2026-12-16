@@ -10,9 +10,10 @@ I orchestrate AI agents to ship products, automate workflows, and turn ideas int
 </p>
 
 <a href="mailto:imahmedtidiane@gmail.com"><img src="https://img.shields.io/badge/Email-imahmedtidiane%40gmail.com-FF451A?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
+<!--
 <br/><br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=imRYiUK&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak"/>
+-->
 
 </div>
