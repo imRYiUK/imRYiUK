@@ -7,6 +7,10 @@
 <p>
 I build stuff.<br/>
 </p>
+
+<p>
+  contact: <a href="mailto:imahmedtidiane@gmail.com">
+</p>
 <!--
 <a href="mailto:imahmedtidiane@gmail.com"><img src="https://img.shields.io/badge/Email-imahmedtidiane%40gmail.com-FF451A?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 -->
