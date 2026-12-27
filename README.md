@@ -1,12 +1,13 @@
 <div align="center">
 
 <img src="./profile/banner.gif" alt="Goku warming up vs Broly" width="100%"/>
-
+<!--
 <h3>Yo, I'm Cheikh Ahmed Tidiane Thiandoum (imRYiUK)</h3>
 
 <p>
 I build stuff.<br/>
 </p>
+-->
 
 <p>
   contact: <a href="mailto:imahmedtidiane@gmail.com">imahmedtidiane@gmail.com</a>
